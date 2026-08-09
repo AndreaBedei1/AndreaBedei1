@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">Andrea Bedei — AI for Autonomous Systems</title>
+  <desc id="desc">Profile banner for Andrea Bedei, PhD researcher working on intelligent mobility, computer vision and underwater robotics.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07111f"/>
+      <stop offset="0.46" stop-color="#10213b"/>
+      <stop offset="1" stop-color="#102d35"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38bdf8"/>
+      <stop offset="0.5" stop-color="#818cf8"/>
+      <stop offset="1" stop-color="#2dd4bf"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#38bdf8" stop-opacity="0.23"/>
+      <stop offset="1" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="50%" cy="50%" r="50%">
+      <stop offset="0" stop-color="#2dd4bf" stop-opacity="0.17"/>
+      <stop offset="1" stop-color="#2dd4bf" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="soft" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="1.5"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="320" rx="26" fill="url(#bg)"/>
+  <circle cx="1040" cy="35" r="265" fill="url(#glowA)"/>
+  <circle cx="1120" cy="290" r="240" fill="url(#glowB)"/>
+
+  <g fill="none" stroke="#7dd3fc" stroke-opacity="0.17" stroke-width="1.5">
+    <path d="M790 42 H905 L952 89 H1090"/>
+    <path d="M850 126 H980 L1032 178 H1160"/>
+    <path d="M748 245 H900 L943 202 H1112"/>
+    <path d="M925 34 V82 L973 130"/>
+    <path d="M1088 103 V152 L1135 199"/>
+    <circle cx="790" cy="42" r="4" fill="#7dd3fc"/>
+    <circle cx="952" cy="89" r="4" fill="#818cf8"/>
+    <circle cx="850" cy="126" r="4" fill="#2dd4bf"/>
+    <circle cx="1032" cy="178" r="4" fill="#7dd3fc"/>
+    <circle cx="748" cy="245" r="4" fill="#818cf8"/>
+    <circle cx="943" cy="202" r="4" fill="#2dd4bf"/>
+  </g>
+
+  <g opacity="0.62" transform="translate(923 220)">
+    <path d="M0 26 C35 -8 74 -8 108 26 C143 60 181 60 216 26" fill="none" stroke="#2dd4bf" stroke-width="2.2"/>
+    <path d="M0 42 C35 8 74 8 108 42 C143 76 181 76 216 42" fill="none" stroke="#38bdf8" stroke-width="1.5" opacity="0.55"/>
+  </g>
+
+  <rect x="70" y="59" width="92" height="5" rx="2.5" fill="url(#accent)"/>
+  <text x="70" y="129" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="55" font-weight="700" fill="#f8fafc" letter-spacing="-1.5">Andrea Bedei</text>
+  <text x="72" y="172" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="23" font-weight="500" fill="#cbd5e1">PhD Researcher · AI for Autonomous Systems</text>
+  <text x="72" y="223" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="18" fill="#93c5fd">INTELLIGENT MOBILITY</text>
+  <circle cx="291" cy="217" r="3" fill="#64748b"/>
+  <text x="307" y="223" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="18" fill="#a5b4fc">COMPUTER VISION</text>
+  <circle cx="493" cy="217" r="3" fill="#64748b"/>
+  <text x="509" y="223" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="18" fill="#5eead4">UNDERWATER ROBOTICS</text>
+
+  <text x="72" y="274" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="14" fill="#94a3b8">perception → state estimation → decision → control → validation</text>
+</svg>
