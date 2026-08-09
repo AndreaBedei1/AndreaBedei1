@@ -137,16 +137,13 @@ Transfer toward real systems
 
 I am particularly interested in research where **AI is evaluated as part of a complete autonomous system**, rather than only as an isolated model.
 
-## GitHub activity
+## Research portfolio
 
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=AndreaBedei1&show_icons=true&hide_border=true&rank_icon=github&include_all_commits=true&theme=transparent" alt="Andrea Bedei GitHub stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AndreaBedei1&layout=compact&hide_border=true&theme=transparent&langs_count=8" alt="Most used languages" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=AndreaBedei1&hide_border=true&theme=transparent" alt="GitHub contribution streak" />
-</div>
+| Area | Representative repositories |
+|---|---|
+| **Underwater autonomy** | [HoloObstacleAvoidance](https://github.com/AndreaBedei1/HoloObstacleAvoidance) · [HoloDroneCompetition](https://github.com/AndreaBedei1/HoloDroneCompetition) · [HoloCoordination](https://github.com/AndreaBedei1/HoloCoordination) |
+| **Vision & wearable sensing** | [AriaGen2Segmentation](https://github.com/AndreaBedei1/AriaGen2Segmentation) · [AriaGen2CarsSegmentation](https://github.com/AndreaBedei1/AriaGen2CarsSegmentation) |
+| **Autonomous driving & safety** | [Formal-pedestrian-protection](https://github.com/AndreaBedei1/Formal-pedestrian-protection) · [TesiAssettoCorsa](https://github.com/AndreaBedei1/TesiAssettoCorsa) |
 
 ## Current focus
 
